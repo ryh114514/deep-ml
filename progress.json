@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:54:28.663Z",
+  "generated_at": "2026-12-10T11:00:58.555Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-10T10:54:21.700Z",
       "last_pushed_at": "2026-12-10T10:54:21.700Z"
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-12-10T11:00:56.239Z",
+      "last_pushed_at": "2026-12-10T11:00:56.239Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
