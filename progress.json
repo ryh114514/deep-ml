@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:18:16.237Z",
+  "generated_at": "2026-12-11T07:02:17.400Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -35,6 +35,19 @@
       "path": "math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations",
       "first_solved_at": "2026-12-11T06:18:15.804Z",
       "last_pushed_at": "2026-12-11T06:18:15.804Z"
+    },
+    "lab:7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c": {
+      "kind": "lab",
+      "id": "7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c",
+      "title": "Lowest Bits per Character",
+      "difficulty": "medium",
+      "category": "Language Modeling",
+      "url": "https://www.deep-ml.com/labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c",
+      "path": "labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c-lowest-bits-per-character",
+      "first_solved_at": "2026-12-11T07:02:17.230Z",
+      "last_pushed_at": "2026-12-11T07:02:17.230Z",
+      "language": "python",
+      "lines": 306
     }
   }
 }
