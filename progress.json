@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:02:17.400Z",
+  "generated_at": "2026-12-11T09:30:03.476Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -48,6 +48,19 @@
       "last_pushed_at": "2026-12-11T07:02:17.230Z",
       "language": "python",
       "lines": 306
+    },
+    "problem:2247": {
+      "kind": "problem",
+      "id": "2247",
+      "title": "Optimal Stopping in a Die Reroll Game with a Reroll Fee",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/2247",
+      "path": "problems/2247-optimal-stopping-in-a-die-reroll-game-with-a-reroll-fee",
+      "first_solved_at": "2026-12-11T09:30:03.482Z",
+      "last_pushed_at": "2026-12-11T09:30:03.482Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }

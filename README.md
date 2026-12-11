@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 1 problems · 1 labs · 2 math · 0 intuition
+**5** solved · 2 problems · 1 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-10 | [solution](problems/0003-reshape-matrix) |
+| [Optimal Stopping in a Die Reroll Game with a Reroll Fee](https://www.deep-ml.com/problems/2247) | medium | 2026-12-11 | [solution](problems/2247-optimal-stopping-in-a-die-reroll-game-with-a-reroll-fee) |
 
 ## Labs
 
