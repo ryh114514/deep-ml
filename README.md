@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 2 problems · 1 labs · 2 math · 1 intuition
+**7** solved · 3 problems · 1 labs · 2 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-10 | [solution](problems/0003-reshape-matrix) |
+| [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-12-13 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |
 | [Optimal Stopping in a Die Reroll Game with a Reroll Fee](https://www.deep-ml.com/problems/2247) | medium | 2026-12-11 | [solution](problems/2247-optimal-stopping-in-a-die-reroll-game-with-a-reroll-fee) |
 
 ## Labs
