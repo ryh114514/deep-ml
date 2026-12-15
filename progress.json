@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:08:41.661Z",
+  "generated_at": "2026-12-15T05:22:58.175Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -113,6 +113,17 @@
       "last_pushed_at": "2026-12-14T08:08:41.308Z",
       "language": "python",
       "lines": 26
+    },
+    "math:544": {
+      "kind": "math",
+      "id": "544",
+      "title": "The Ratio Loss: How a Soft Penalty Steers a Discrete Compression Rate",
+      "difficulty": "hard",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/544",
+      "path": "math/0544-the-ratio-loss-how-a-soft-penalty-steers-a-discrete-compression-rate",
+      "first_solved_at": "2026-12-15T05:22:57.472Z",
+      "last_pushed_at": "2026-12-15T05:22:57.472Z"
     }
   }
 }
