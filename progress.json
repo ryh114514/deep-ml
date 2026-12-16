@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:22:58.175Z",
+  "generated_at": "2026-12-16T04:39:36.390Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -124,6 +124,19 @@
       "path": "math/0544-the-ratio-loss-how-a-soft-penalty-steers-a-discrete-compression-rate",
       "first_solved_at": "2026-12-15T05:22:57.472Z",
       "last_pushed_at": "2026-12-15T05:22:57.472Z"
+    },
+    "intuition:how-far-can-it-see": {
+      "kind": "intuition",
+      "id": "how-far-can-it-see",
+      "title": "How far can it see?",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/how-far-can-it-see",
+      "path": "intuition/how-far-can-it-see-how-far-can-it-see",
+      "first_solved_at": "2026-12-16T04:39:35.695Z",
+      "last_pushed_at": "2026-12-16T04:39:35.695Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
