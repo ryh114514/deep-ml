@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:43:38.004Z",
+  "generated_at": "2026-12-17T05:14:18.021Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -150,6 +150,19 @@
       "last_pushed_at": "2026-12-16T04:43:37.376Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1520": {
+      "kind": "problem",
+      "id": "1520",
+      "title": "Loop Nest Codegen for a Reduction: Render, Compile, Run",
+      "difficulty": "hard",
+      "category": "Compilers",
+      "url": "https://www.deep-ml.com/problems/1520",
+      "path": "problems/1520-loop-nest-codegen-for-a-reduction-render-compile-run",
+      "first_solved_at": "2026-12-17T05:14:17.224Z",
+      "last_pushed_at": "2026-12-17T05:14:17.224Z",
+      "language": "python",
+      "lines": 120
     }
   }
 }
