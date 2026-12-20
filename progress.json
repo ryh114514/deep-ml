@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:55:03.924Z",
+  "generated_at": "2026-12-20T03:53:46.298Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -200,6 +200,19 @@
       "path": "math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior",
       "first_solved_at": "2026-12-19T03:55:03.356Z",
       "last_pushed_at": "2026-12-19T03:55:03.356Z"
+    },
+    "intuition:ask-a-hundred-judges": {
+      "kind": "intuition",
+      "id": "ask-a-hundred-judges",
+      "title": "Ask 25 bad judges",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/ask-a-hundred-judges",
+      "path": "intuition/ask-a-hundred-judges-ask-25-bad-judges",
+      "first_solved_at": "2026-12-20T03:53:45.956Z",
+      "last_pushed_at": "2026-12-20T03:53:45.956Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
