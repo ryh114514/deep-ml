@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 6 problems · 2 labs · 4 math · 6 intuition
+**19** solved · 7 problems · 2 labs · 4 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-12-13 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |
 | [Optimal Stopping in a Die Reroll Game with a Reroll Fee](https://www.deep-ml.com/problems/2247) | medium | 2026-12-11 | [solution](problems/2247-optimal-stopping-in-a-die-reroll-game-with-a-reroll-fee) |
 | [Loop Nest Codegen for a Reduction: Render, Compile, Run](https://www.deep-ml.com/problems/1520) | hard | 2026-12-17 | [solution](problems/1520-loop-nest-codegen-for-a-reduction-render-compile-run) |
+| [Streaming Output Parser with UTF-8 Buffering and Incremental Delimiter Matching](https://www.deep-ml.com/problems/1642) | hard | 2026-12-22 | [solution](problems/1642-streaming-output-parser-with-utf-8-buffering-and-incremental-delimiter-matching) |
 
 ## Labs
 
