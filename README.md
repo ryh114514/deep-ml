@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**19** solved · 7 problems · 2 labs · 4 math · 6 intuition
+**20** solved · 7 problems · 2 labs · 5 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-10 | [solution](math/0001-derivatives-and-gradients) |
+| [Bayes Factor for a Fair Coin and the Bayesian Occam's Razor](https://www.deep-ml.com/math-problems/395) | medium | 2026-12-23 | [solution](math/0395-bayes-factor-for-a-fair-coin-and-the-bayesian-occam-s-razor) |
 | [Optical Flow: Brightness Constancy, the Aperture Problem and the Lucas-Kanade Equations](https://www.deep-ml.com/math-problems/575) | medium | 2026-12-11 | [solution](math/0575-optical-flow-brightness-constancy-the-aperture-problem-and-the-lucas-kanade-equations) |
 | [Inverting a Classifier: the Langevin Update under a Gaussian Prior](https://www.deep-ml.com/math-problems/481) | hard | 2026-12-19 | [solution](math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior) |
 | [The Ratio Loss: How a Soft Penalty Steers a Discrete Compression Rate](https://www.deep-ml.com/math-problems/544) | hard | 2026-12-15 | [solution](math/0544-the-ratio-loss-how-a-soft-penalty-steers-a-discrete-compression-rate) |
