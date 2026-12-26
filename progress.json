@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:24:45.027Z",
+  "generated_at": "2026-12-26T06:56:46.117Z",
   "items": {
     "math:1": {
       "kind": "math",
@@ -276,6 +276,19 @@
       "last_pushed_at": "2026-12-25T05:24:45.769Z",
       "language": "python",
       "lines": 44
+    },
+    "lab:32": {
+      "kind": "lab",
+      "id": "32",
+      "title": "MNIST: Design Your Own Tinygrad Optimizer",
+      "difficulty": "medium",
+      "category": "Optimizers",
+      "url": "https://www.deep-ml.com/labs/32",
+      "path": "labs/0032-mnist-design-your-own-tinygrad-optimizer",
+      "first_solved_at": "2026-12-26T06:56:46.084Z",
+      "last_pushed_at": "2026-12-26T06:56:46.084Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
